@@ -1,1005 +1,711 @@
 {
   "site": {
-    "title": "Example design review",
-    "brand": "Team · Design review",
-    "description": "Example gallery built from presentation-gallery-template.",
+    "title": "Enterprise CRM — Marketing V1 Demo Catalog",
+    "brand": "Enterprise · Marketing V1 Demos",
+    "description": "Video walkthroughs and dev blocker reports for all 16 Marketing V1 Done features on account1.enterprisecrmdev.com.",
     "toc": true,
-    "toc_title": "Contents",
+    "toc_title": "Marketing V1 Features",
     "theme": {
       "mode": "light",
       "accent": "#1f4fff"
     },
-    "nav": [
-      {
-        "label": "Contents",
-        "href": "#toc"
-      },
-      {
-        "label": "Numbers",
-        "href": "#numbers"
-      },
-      {
-        "label": "Charts",
-        "href": "#charts"
-      },
-      {
-        "label": "Options",
-        "href": "#options"
-      },
-      {
-        "label": "FAQ",
-        "href": "#faq"
-      }
-    ],
     "footer": {
-      "left": "Draft for discussion. Not indexed by search engines. All figures on this page are example data.",
-      "right": "Edit content.json to change everything on this page."
+      "left": "Enterprise CRM · Marketing V1 Demo Catalog (account1.enterprisecrmdev.com)",
+      "right": "Recorded Dec 20, 2026 · Account Representative Workspace"
     }
   },
   "sections": [
     {
       "type": "intro",
-      "id": "intro",
-      "eyebrow": "Design review · Example",
-      "title": "Four directions for the new homepage",
-      "text": "Each option below links to its own page. Name what you like by number, such as **the hero from 02 and the pricing from 04**. This demo shows every section type the template supports.",
-      "notes": [
-        {
-          "title": "How to use",
-          "text": "Edit `content.json`, drop images in `assets/`, push. The site rebuilds on its own."
-        },
-        {
-          "title": "Content",
-          "text": "Every block on this page comes from one JSON file."
-        },
-        {
-          "title": "Private by default",
-          "text": "Pages carry noindex and robots.txt blocks crawlers, but anyone with the link can open it."
-        }
-      ]
-    },
-    {
-      "type": "callout",
-      "id": "about",
-      "tone": "info",
-      "lead": "About the numbers:",
-      "compact": true,
-      "eyebrow": "Note",
-      "toc": false,
-      "text": "Every figure, date and vendor on this page is **example data** invented for the demo. Swap in your own."
-    },
-    {
-      "type": "highlights",
-      "id": "start",
-      "eyebrow": "Start here",
-      "nav": "Start here",
-      "title": "Two worth discussing first",
-      "items": [
-        {
-          "ref": "01",
-          "title": "Option A",
-          "text": "The safest base: thin rules, line-art graphics, blue accent.",
-          "href": "#item-01"
-        },
-        {
-          "ref": "03",
-          "title": "Option C",
-          "text": "Dark and premium. Tests a moodier brand.",
-          "href": "#item-03"
-        }
-      ]
+      "title": "Enterprise CRM — Marketing V1 Demo Catalog",
+      "text": "Recorded walkthroughs and live blocker reports for every V1 Done item (`Shipped` and `Merged to dev`) in the Marketing backlog. Recorded on **December 20, 2026** in the real development environment (`https://account1.enterprisecrmdev.com`, Account 1, Account Representative workspace via `account1-rep@enterprisecrm.com`)."
     },
     {
       "type": "metrics",
-      "id": "numbers",
-      "eyebrow": "Key numbers",
-      "title": "Headline numbers",
-      "text": "Example data: four KPI cards. Tone colors a value.",
+      "id": "overview-metrics",
+      "toc": false,
       "items": [
         {
-          "label": "Options reviewed",
-          "value": "4",
-          "detail": "Two light, one dark, one mixed"
+          "label": "Total V1 Done",
+          "value": "16",
+          "detail": "Shipped + Merged to dev in Notion Marketing Backlog",
+          "tone": "accent"
         },
         {
-          "label": "Page weight",
-          "value": "212 KB",
-          "detail": "Down from 1.4 MB on the current site",
+          "label": "Demos Recorded",
+          "value": "12",
+          "detail": "1280×720 H.264 MP4 walkthroughs in Account 1 dev",
           "tone": "success"
         },
         {
-          "label": "Open questions",
-          "value": "6",
-          "detail": "Three need a decision this week",
-          "tone": "warning"
-        },
-        {
-          "label": "Est. build time",
-          "value": "3 wk",
-          "detail": "For the chosen direction"
-        }
-      ]
-    },
-    {
-      "type": "callout",
-      "id": "callouts",
-      "eyebrow": "Callouts",
-      "title": "Callouts and alerts",
-      "text": "Four tones: info, success, warning and danger. Use `lead` for the bold opening phrase.",
-      "tone": "success",
-      "lead": "Success:",
-      "toc": true
-    },
-    {
-      "type": "table",
-      "id": "vendors",
-      "eyebrow": "Data table",
-      "nav": "Table",
-      "title": "Sortable and filterable table",
-      "text": "Example data. Click a column header to sort. Type to filter rows. Use the dropdown to filter by region. Cells can be links, pills or plain text.",
-      "columns": [
-        "Vendor",
-        "Region",
-        {
-          "label": "Monthly price",
-          "align": "end"
-        },
-        {
-          "label": "Uptime",
-          "align": "end"
-        },
-        "Status",
-        "Notes"
-      ],
-      "align": [
-        "start",
-        "start",
-        "end",
-        "end",
-        "start",
-        "start"
-      ],
-      "filter": true,
-      "filters": [
-        "Region"
-      ],
-      "emphasis": [],
-      "rows": [
-        [
-          {
-            "text": "Northwind Hosting",
-            "href": "https://example.com/northwind"
-          },
-          "US East",
-          "$429",
-          "99.99%",
-          {
-            "text": "Recommended",
-            "tone": "success"
-          },
-          "Setup fee waived"
-        ],
-        [
-          "Contoso Rack",
-          "US East",
-          "$499",
-          "99.95%",
-          {
-            "text": "Shortlist",
-            "tone": "info"
-          },
-          "3-year term"
-        ],
-        [
-          "Fabrikam Colo",
-          "US West",
-          "$454",
-          "99.90%",
-          {
-            "text": "Shortlist",
-            "tone": "info"
-          },
-          "1-year term"
-        ],
-        [
-          "Globex Data",
-          "EU",
-          "$610",
-          "99.99%",
-          {
-            "text": "Check power",
-            "tone": "warning"
-          },
-          "Voltage not stated"
-        ],
-        [
-          "Initech Cloud",
-          "EU",
-          "$388",
-          "99.50%",
-          {
-            "text": "Rejected",
-            "tone": "danger"
-          },
-          "Uptime below target"
-        ],
-        [
-          "Umbrella Racks",
-          "US West",
-          "$1,009",
-          "99.99%",
-          {
-            "text": "Too large",
-            "tone": "warning"
-          },
-          "Full rack only"
-        ]
-      ],
-      "caption": "Numeric columns sort as numbers; the $ and % signs are ignored."
-    },
-    {
-      "type": "grid",
-      "id": "charts",
-      "eyebrow": "Charts",
-      "nav": "Charts",
-      "title": "Bar and donut charts",
-      "text": "Example data. Charts are drawn at build time as plain SVG or CSS. No libraries.",
-      "columns": 2,
-      "sections": [
-        {
-          "type": "chart",
-          "kind": "bar",
-          "title": "Average monthly savings",
-          "data": [
-            {
-              "label": "Option A",
-              "value": 38,
-              "display": "$38"
-            },
-            {
-              "label": "Option B",
-              "value": 24,
-              "display": "$24"
-            },
-            {
-              "label": "Option C",
-              "value": 51,
-              "display": "$51"
-            },
-            {
-              "label": "Option D",
-              "value": -6,
-              "display": "-$6"
-            }
-          ],
-          "emphasis": 2,
-          "caption": "kind: bar. emphasis highlights one row."
-        },
-        {
-          "type": "chart",
-          "kind": "donut",
-          "title": "Where the budget goes",
-          "data": [
-            {
-              "label": "Design",
-              "value": 42000
-            },
-            {
-              "label": "Engineering",
-              "value": 88000
-            },
-            {
-              "label": "Content",
-              "value": 18000
-            },
-            {
-              "label": "Hosting",
-              "value": 9000
-            }
-          ],
-          "prefix": "$",
-          "center": "$157k",
-          "caption": "kind: donut (pie)."
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "id": "charts2",
-      "eyebrow": "Charts",
-      "title": "Column, line and area charts",
-      "text": "Example data.",
-      "columns": 2,
-      "sections": [
-        {
-          "type": "chart",
-          "kind": "column",
-          "title": "Signups per week",
-          "data": [
-            {
-              "label": "W1",
-              "value": 120
-            },
-            {
-              "label": "W2",
-              "value": 180
-            },
-            {
-              "label": "W3",
-              "value": 150
-            },
-            {
-              "label": "W4",
-              "value": 260
-            },
-            {
-              "label": "W5",
-              "value": 310
-            },
-            {
-              "label": "W6",
-              "value": 280
-            }
-          ],
-          "emphasis": 4,
-          "caption": "kind: column."
-        },
-        {
-          "type": "chart",
-          "kind": "line",
-          "title": "Page speed score by option",
-          "x": [
-            "Jan",
-            "Feb",
-            "Mar",
-            "Apr",
-            "May",
-            "Jun"
-          ],
-          "series": [
-            {
-              "name": "Option A",
-              "values": [
-                62,
-                68,
-                74,
-                81,
-                84,
-                90
-              ]
-            },
-            {
-              "name": "Option C",
-              "values": [
-                55,
-                59,
-                70,
-                72,
-                79,
-                86
-              ]
-            }
-          ],
-          "caption": "kind: line, two series."
-        },
-        {
-          "type": "chart",
-          "kind": "area",
-          "title": "Cumulative page views (thousands)",
-          "x": [
-            "Mon",
-            "Tue",
-            "Wed",
-            "Thu",
-            "Fri",
-            "Sat",
-            "Sun"
-          ],
-          "series": [
-            {
-              "name": "Views",
-              "values": [
-                12,
-                31,
-                55,
-                70,
-                98,
-                112,
-                130
-              ]
-            }
-          ],
-          "suffix": "k",
-          "caption": "kind: area."
-        },
-        {
-          "type": "chart",
-          "kind": "column",
-          "title": "Grouped columns",
-          "x": [
-            "Q1",
-            "Q2",
-            "Q3",
-            "Q4"
-          ],
-          "series": [
-            {
-              "name": "2025",
-              "values": [
-                40,
-                55,
-                48,
-                70
-              ]
-            },
-            {
-              "name": "2026",
-              "values": [
-                52,
-                63,
-                71,
-                90
-              ]
-            }
-          ],
-          "caption": "kind: column with several series."
-        }
-      ]
-    },
-    {
-      "type": "matrix",
-      "id": "compare",
-      "eyebrow": "Comparison",
-      "nav": "Comparison",
-      "title": "Which elements each option uses",
-      "text": "Text cells show a value; true shows a dot, false shows a dash.",
-      "item_label": "Option",
-      "columns": [
-        "Mode",
-        "Hero",
-        "Ruled lines",
-        "Isometric art",
-        "Pricing table"
-      ],
-      "rows": [
-        {
-          "number": "01",
-          "item": "Option A",
-          "href": "#item-01",
-          "values": [
-            "Light",
-            "Question headline",
-            true,
-            true,
-            false
-          ]
-        },
-        {
-          "number": "02",
-          "item": "Option B",
-          "href": "#item-02",
-          "values": [
-            "Light",
-            "Full-bleed scene",
-            true,
-            true,
-            true
-          ]
-        },
-        {
-          "number": "03",
-          "item": "Option C",
-          "href": "#item-03",
-          "values": [
-            "Dark",
-            "Centered product UI",
-            true,
-            false,
-            true
-          ]
-        },
-        {
-          "number": "04",
-          "item": "Option D",
-          "href": "#item-04",
-          "values": [
-            "Light",
-            "Split",
-            false,
-            true,
-            false
-          ]
-        }
-      ]
-    },
-    {
-      "type": "cards",
-      "id": "options",
-      "eyebrow": "All options",
-      "nav": "All options",
-      "title": "The four options",
-      "columns": 2,
-      "ratio": "16/10",
-      "cta": "Open",
-      "items": [
-        {
-          "number": "01",
-          "name": "Option A",
-          "note": "Closest to the reference site. Hairline rails and a line-art stack.",
-          "image": "assets/example/option-a.svg",
-          "href": "assets/example/option-a.svg",
-          "accent": "#1f4fff",
-          "tags": [
-            "Light",
-            "Rails",
-            "Line art"
-          ],
-          "links": [
-            {
-              "label": "Live demo",
-              "href": "assets/example/live-demo.html"
-            }
-          ]
-        },
-        {
-          "number": "02",
-          "name": "Option B",
-          "note": "Bold black rules with one orange signal color.",
-          "image": "assets/example/option-b.svg",
-          "href": "assets/example/option-b.svg",
-          "accent": "#ff4f12",
-          "tags": [
-            "Light",
-            "Heavy rules",
-            "Blocks"
-          ]
-        },
-        {
-          "number": "03",
-          "name": "Option C",
-          "note": "Dark, premium, product UI as the hero.",
-          "image": "assets/example/option-c.svg",
-          "href": "assets/example/option-c.svg",
-          "accent": "#0b0d12",
-          "tags": [
-            "Dark",
-            "Glass"
-          ],
-          "links": [
-            {
-              "label": "Mobile view",
-              "href": "assets/example/option-c.svg"
-            }
-          ]
-        },
-        {
-          "number": "04",
-          "name": "Option D",
-          "note": "Tells the product story with a flow graphic.",
-          "image": "assets/example/option-d.svg",
-          "href": "assets/example/option-d.svg",
-          "accent": "#00a35c",
-          "tags": [
-            "Light",
-            "Flow"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "id": "details",
-      "eyebrow": "Details",
-      "nav": false,
-      "title": "Properties and status rows",
-      "text": "Example data.",
-      "columns": 2,
-      "sections": [
-        {
-          "type": "properties",
-          "title": "Option A at a glance",
-          "items": [
-            {
-              "label": "Mode",
-              "value": "Light"
-            },
-            {
-              "label": "Accent",
-              "value": "#1f4fff"
-            },
-            {
-              "label": "Status",
-              "value": "Recommended",
-              "tone": "success"
-            },
-            {
-              "label": "Owner",
-              "value": "Design team"
-            },
-            {
-              "label": "Risk",
-              "value": "Low",
-              "tone": "info"
-            },
-            {
-              "label": "Next review",
-              "value": "Dec 20"
-            }
-          ],
-          "columns": 1
-        },
-        {
-          "type": "rows",
-          "title": "Review checklist status",
-          "items": [
-            {
-              "title": "Brand colors",
-              "meta": "Dec 14",
-              "status": {
-                "label": "Done",
-                "tone": "success"
-              }
-            },
-            {
-              "title": "Mobile layout",
-              "meta": "Dec 15",
-              "detail": "Hero wraps at 360 px",
-              "status": {
-                "label": "In review",
-                "tone": "warning"
-              }
-            },
-            {
-              "title": "Pricing table",
-              "meta": "Dec 18",
-              "status": {
-                "label": "Blocked",
-                "tone": "danger"
-              }
-            },
-            {
-              "title": "Legal copy",
-              "meta": "Dec 19",
-              "status": {
-                "label": "Queued",
-                "tone": "info"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "timeline",
-      "id": "timeline",
-      "eyebrow": "Timeline",
-      "nav": false,
-      "title": "Plan and milestones",
-      "text": "Example data. Bars take ISO dates; an item with only a start date becomes a milestone. `today` draws the dashed marker.",
-      "today": "2026-12-16",
-      "items": [
-        {
-          "label": "Discovery",
-          "start": "2026-12-01",
-          "end": "2026-12-12",
-          "tone": "success",
-          "detail": "Interviews"
-        },
-        {
-          "label": "Concept round",
-          "start": "2026-12-08",
-          "end": "2026-12-19",
-          "tone": "accent"
-        },
-        {
-          "label": "Review with team",
-          "start": "2026-12-20",
-          "tone": "warning"
-        },
-        {
-          "label": "Build",
-          "start": "2026-12-22",
-          "end": "2027-01-23",
-          "tone": "accent"
-        },
-        {
-          "label": "Launch",
-          "start": "2027-01-26",
+          "label": "Blocked in Dev",
+          "value": "4",
+          "detail": "Documented with screenshots & exact environment blockers",
           "tone": "danger"
         }
       ]
     },
     {
-      "type": "diagram",
-      "id": "flow",
-      "eyebrow": "Diagram",
-      "nav": false,
-      "title": "How a change reaches the site",
-      "text": "Example data. Nodes lay out automatically from the edges; `direction` is horizontal or vertical. Node kinds: default, terminal, decision, person, accent.",
-      "direction": "horizontal",
-      "nodes": [
-        {
-          "id": "edit",
-          "label": "Edit content.json",
-          "detail": "Add images to assets/",
-          "kind": "terminal"
-        },
-        {
-          "id": "push",
-          "label": "Push to main",
-          "detail": "git push"
-        },
-        {
-          "id": "ok",
-          "label": "Build passes?",
-          "detail": "python3 build.py",
-          "kind": "decision"
-        },
-        {
-          "id": "fix",
-          "label": "Fix the error",
-          "detail": "Message names the section",
-          "kind": "person"
-        },
-        {
-          "id": "live",
-          "label": "Live on Pages",
-          "detail": "github.io link to share",
-          "kind": "accent"
-        }
+      "type": "table",
+      "id": "catalog-index",
+      "eyebrow": "Index",
+      "title": "Marketing V1 Done — All 16 Features",
+      "filter": true,
+      "filters": [
+        "Backlog Status",
+        "Demo Status"
       ],
-      "edges": [
-        {
-          "from": "edit",
-          "to": "push"
-        },
-        {
-          "from": "push",
-          "to": "ok"
-        },
-        {
-          "from": "ok",
-          "to": "live",
-          "label": "yes"
-        },
-        {
-          "from": "ok",
-          "to": "fix",
-          "label": "no"
-        }
-      ]
-    },
-    {
-      "type": "steps",
-      "id": "steps",
-      "eyebrow": "Steps",
-      "nav": false,
-      "title": "Numbered steps",
-      "text": "Steps take a title and optional detail.",
-      "items": [
-        {
-          "title": "Create a repo from the template",
-          "detail": "Use **Use this template**, public visibility."
-        },
-        {
-          "title": "Edit content.json",
-          "detail": "Start by deleting the sections you don't need."
-        },
-        {
-          "title": "Add your images to assets/",
-          "detail": "Reference them as `assets/your-file.png`."
-        },
-        {
-          "title": "Push and share the link"
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "id": "lists",
-      "eyebrow": "Lists",
-      "nav": false,
-      "title": "Bullet, numbered and checklist",
-      "columns": 3,
-      "sections": [
-        {
-          "type": "list",
-          "style": "bullet",
-          "title": "Bullets",
-          "items": [
-            "Hero copy is final",
-            "Prices come from the live site",
-            "Logos are placeholders"
-          ]
-        },
-        {
-          "type": "list",
-          "style": "number",
-          "title": "Numbered",
-          "items": [
-            "Pick a hero",
-            "Pick a line style",
-            "Pick a palette"
-          ]
-        },
-        {
-          "type": "list",
-          "style": "check",
-          "title": "Checklist (clickable)",
-          "items": [
-            {
-              "text": "Brand colors approved",
-              "done": true
-            },
-            {
-              "text": "Mobile layout checked",
-              "done": true
-            },
-            {
-              "text": "Legal copy reviewed",
-              "done": false
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "proscons",
-      "id": "proscons",
-      "eyebrow": "Pros and cons",
-      "nav": false,
-      "title": "Option C: dark and premium",
-      "pros_heading": "For",
-      "cons_heading": "Against",
-      "pros": [
-        "Feels like a developer product",
-        "Product UI stands out on black",
-        "Fewer competing accent colors"
+      "columns": [
+        "ID",
+        "Feature",
+        "Module",
+        "Backlog Status",
+        "Demo Status",
+        "Demo / Blocker"
       ],
-      "cons": [
-        "Harder to print",
-        "Needs new brand photography",
-        "Lower contrast for long text if rushed"
+      "rows": [
+        [
+          {
+            "text": "M-01",
+            "href": "#item-m-01"
+          },
+          "Send tracking data layer (a record per recipient and a snapshot of who was emailed)",
+          "Email",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Blocked",
+            "tone": "danger"
+          },
+          {
+            "text": "See blocker",
+            "href": "#item-m-01"
+          }
+        ],
+        [
+          {
+            "text": "M-02",
+            "href": "#item-m-02"
+          },
+          "Real email analytics",
+          "Email Analytics",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-02/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-03",
+            "href": "#item-m-03"
+          },
+          "Exclusion rules (open-pipeline leads, customers)",
+          "Email / Audience",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-03/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-04",
+            "href": "#item-m-04"
+          },
+          "Sending-domain authentication and deliverability (SPF/DKIM/DMARC)",
+          "Email Deliverability",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-04/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-05",
+            "href": "#item-m-05"
+          },
+          "Social publishing on Facebook, Instagram, LinkedIn and X, with live testing and private-media fix",
+          "Social Publishing",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Blocked",
+            "tone": "danger"
+          },
+          {
+            "text": "See blocker",
+            "href": "#item-m-05"
+          }
+        ],
+        [
+          {
+            "text": "M-06",
+            "href": "#item-m-06"
+          },
+          "Unified social inbox (Facebook and Instagram first)",
+          "Social Inbox",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Blocked",
+            "tone": "danger"
+          },
+          {
+            "text": "See blocker",
+            "href": "#item-m-06"
+          }
+        ],
+        [
+          {
+            "text": "M-07",
+            "href": "#item-m-07"
+          },
+          "Campaign builder reliability (rolled-up bugs)",
+          "Campaigns",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-07/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-08",
+            "href": "#item-m-08"
+          },
+          "Form submission starts an email sequence",
+          "Forms & Automation",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-08/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-09",
+            "href": "#item-m-09"
+          },
+          "Email designer, templates and personalization tokens",
+          "Email Designer",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-09/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-10",
+            "href": "#item-m-10"
+          },
+          "Segments and contact upload, plus \"Add to campaign\" actions",
+          "Segments & Contacts",
+          {
+            "text": "Shipped",
+            "tone": "success"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-10/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-11",
+            "href": "#item-m-11"
+          },
+          "Linear drip sequences (email, wait, email)",
+          "Email Sequences",
+          {
+            "text": "Shipped",
+            "tone": "success"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-11/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-12",
+            "href": "#item-m-12"
+          },
+          "Forms and landing pages with UTM capture",
+          "Forms & Landing Pages",
+          {
+            "text": "Shipped",
+            "tone": "success"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-12/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-13",
+            "href": "#item-m-13"
+          },
+          "Pre-send unsubscribe and suppression",
+          "Email Compliance",
+          {
+            "text": "Shipped",
+            "tone": "success"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-13/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-14",
+            "href": "#item-m-14"
+          },
+          "Credits for Marketing activities (email 10 per credit, social reply 10 per credit, AI-drafted reply, social sync 100 matched messages per credit)",
+          "Billing & Credits",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Blocked",
+            "tone": "danger"
+          },
+          {
+            "text": "See blocker",
+            "href": "#item-m-14"
+          }
+        ],
+        [
+          {
+            "text": "M-15",
+            "href": "#item-m-15"
+          },
+          "Hide SMS, PPC and Ads; remove demo data from segment and social screens",
+          "Marketing Cleanup",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-15/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-16",
+            "href": "#item-m-16"
+          },
+          "Fixed marketing dashboard (funnel, channel attribution)",
+          "Marketing Dashboard",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-16/demo.mp4"
+          }
+        ]
       ]
     },
     {
-      "type": "code",
-      "id": "code",
-      "eyebrow": "Code",
-      "nav": false,
-      "title": "Code block with copy button",
-      "filename": "content.json",
-      "language": "json",
-      "code": "{\n  \"type\": \"metrics\",\n  \"items\": [\n    { \"label\": \"Open questions\", \"value\": \"6\", \"tone\": \"warning\" }\n  ]\n}",
-      "caption": "Any text works: shell commands, SQL, config, logs."
+      "type": "callout",
+      "id": "item-m-01",
+      "eyebrow": "M-01 · Email · Merged to dev · BLOCKED",
+      "title": "M-01 — Send tracking data layer (a record per recipient and a snapshot of who was emailed)",
+      "toc_label": "M-01 [Blocked]: Send tracking data layer (a record per…",
+      "tone": "danger",
+      "lead": "Blocked in Account 1 dev:",
+      "text": "Email tracking signing key (MAILGUN_WEBHOOK_SIGNING_KEY) is not configured on account1.enterprisecrmdev.com. Account Settings (/admin/account-settings) explicitly warns: \"The email tracking signing key is not set on this server. Mail still sends. Open and click links are left out.\" Live Mailgun webhook delivery/open/click callbacks return 503, so per-recipient tracking events cannot be recorded live in dev."
     },
     {
       "type": "media",
-      "id": "media",
-      "eyebrow": "Media",
+      "toc": false,
       "nav": false,
-      "title": "Image and video gallery",
-      "text": "One image, or `items` for a gallery. Video files (.mp4, .webm) get playback controls.",
-      "columns": 3,
-      "ratio": "16/10",
+      "columns": 2,
+      "ratio": "16/9",
       "items": [
         {
-          "src": "assets/example/option-a.svg",
-          "alt": "Option A placeholder",
-          "caption": "Option A hero",
-          "href": "assets/example/option-a.svg"
+          "type": "image",
+          "src": "assets/v1/marketing/M-01/blocked-1.png",
+          "alt": "M-01 blocker screenshot 1",
+          "caption": "M-01 dev environment state (screenshot 1)"
         },
         {
-          "src": "assets/example/option-b.svg",
-          "alt": "Option B placeholder",
-          "caption": "Option B hero"
-        },
-        {
-          "src": "assets/example/clip.mp4",
-          "caption": "Example video clip",
-          "type": "video"
+          "type": "image",
+          "src": "assets/v1/marketing/M-01/blocked-2.png",
+          "alt": "M-01 blocker screenshot 2",
+          "caption": "M-01 dev environment state (screenshot 2)"
         }
       ]
     },
     {
-      "type": "embed",
-      "id": "live",
-      "eyebrow": "Live HTML",
-      "nav": "Live",
-      "title": "An embedded live page",
-      "text": "Point src at any HTML file in assets/ or any public URL that allows embedding.",
-      "src": "assets/example/live-demo.html",
-      "height": 420,
-      "caption": "assets/example/live-demo.html"
-    },
-    {
-      "type": "accordion",
-      "id": "faq",
-      "eyebrow": "FAQ",
-      "nav": "FAQ",
-      "title": "Questions and answers",
+      "type": "media",
+      "id": "item-m-02",
+      "eyebrow": "M-02 · Email Analytics · Merged to dev",
+      "title": "M-02 — Real email analytics",
+      "toc_label": "M-02: Real email analytics",
+      "lead": "Open `/marketing/channels/email` to view per-email Recipients, Opens, Clicks, and Open Rate columns, visit `/marketing/emails` for Open Rate and CTR summary cards, and click an Active campaign in `/marketing/campaigns` to inspect the Overview funnel (Delivered, Bounced, Opens, Clicks, Conversions, Unsubscribes) and link/device/mail-service breakdowns. — [Open / download video](assets/v1/marketing/M-02/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
       "items": [
         {
-          "q": "Can anyone with the link open this?",
-          "a": "Yes. There is no login. Pages carry noindex and `robots.txt` blocks crawlers, but the link is not secret.",
-          "open": true
-        },
-        {
-          "q": "Why must the repo be public?",
-          "a": "GitHub Pages only works on public repositories on the current plan."
-        },
-        {
-          "q": "Can I add my own section type?",
-          "a": [
-            "Add a function to `build.py` and register it in `RENDER`.",
-            "It must return an HTML string."
-          ]
+          "type": "video",
+          "src": "assets/v1/marketing/M-02/demo.mp4",
+          "caption": "M-02 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-02/demo.mp4)"
         }
       ]
     },
     {
-      "type": "links",
-      "id": "links",
-      "eyebrow": "Links",
-      "nav": false,
-      "title": "Link cards",
-      "columns": 3,
+      "type": "media",
+      "id": "item-m-03",
+      "eyebrow": "M-03 · Email / Audience · Merged to dev",
+      "title": "M-03 — Exclusion rules (open-pipeline leads, customers)",
+      "toc_label": "M-03: Exclusion rules (open-pipeline leads, customers)",
+      "lead": "Open `/marketing/channels/email`, click any draft email (such as Monthly Newsletter — June draft), switch to the Review tab, and inspect the Summary panel showing Selected recipients, Excluded recipients (enforcing open-pipeline lead and customer exclusions), and the Edit recipients dialog. — [Open / download video](assets/v1/marketing/M-03/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
       "items": [
         {
-          "title": "Design brief (example)",
-          "site": "Notion",
-          "date": "Dec 4, 2026",
-          "href": "https://example.com/brief"
-        },
-        {
-          "title": "Reference site",
-          "site": "example.com",
-          "note": "Hairline rules and mono labels.",
-          "href": "https://example.com/reference"
-        },
-        {
-          "title": "Analytics export",
-          "site": "Sheets",
-          "date": "Dec 10, 2026",
-          "href": "https://example.com/export"
+          "type": "video",
+          "src": "assets/v1/marketing/M-03/demo.mp4",
+          "caption": "M-03 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-03/demo.mp4)"
         }
       ]
     },
     {
-      "type": "links",
-      "id": "sources",
-      "eyebrow": "Sources",
-      "nav": false,
-      "title": "Sources and footnotes",
-      "style": "list",
+      "type": "media",
+      "id": "item-m-04",
+      "eyebrow": "M-04 · Email Deliverability · Merged to dev",
+      "title": "M-04 — Sending-domain authentication and deliverability (SPF/DKIM/DMARC)",
+      "toc_label": "M-04: Sending-domain authentication and deliverability…",
+      "lead": "Navigate to `/admin/sending-domains` to manage authenticated sending domains, check SPF/DKIM/DMARC verification status in the table, and click New sending domain to add and verify a custom domain. — [Open / download video](assets/v1/marketing/M-04/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
       "items": [
         {
-          "title": "Vendor pricing page, Northwind (example)",
-          "site": "example.com",
-          "date": "retrieved Dec 14, 2026",
-          "href": "https://example.com/northwind"
-        },
-        {
-          "title": "Uptime report Q3 (example)",
-          "site": "example.com",
-          "date": "retrieved Dec 14, 2026",
-          "href": "https://example.com/uptime"
+          "type": "video",
+          "src": "assets/v1/marketing/M-04/demo.mp4",
+          "caption": "M-04 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-04/demo.mp4)"
         }
       ]
     },
     {
-      "type": "text",
-      "id": "next",
-      "eyebrow": "Next steps",
+      "type": "callout",
+      "id": "item-m-05",
+      "eyebrow": "M-05 · Social Publishing · Merged to dev · BLOCKED",
+      "title": "M-05 — Social publishing on Facebook, Instagram, LinkedIn and X, with live testing and private-media fix",
+      "toc_label": "M-05 [Blocked]: Social publishing on Facebook, Instagr…",
+      "tone": "danger",
+      "lead": "Blocked in Account 1 dev:",
+      "text": "No live social OAuth accounts (Facebook, Instagram, LinkedIn, or X) are connected in Account 1 dev (/settings shows all four as \"Not connected\", and SOCIAL_LIVE_* credentials are not configured). Existing test post in /marketing/channels/social shows status \"Failed\", so live cross-platform publishing and private-media delivery cannot be demonstrated end-to-end."
+    },
+    {
+      "type": "media",
+      "toc": false,
       "nav": false,
-      "title": "What happens next",
-      "paragraphs": [
-        "Reply in the thread with the numbers you like. We will combine them into one direction for the next round."
-      ],
-      "bullets": [
-        "Pick a hero",
-        "Pick a line style",
-        "Flag anything that feels off-brand"
+      "columns": 2,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "image",
+          "src": "assets/v1/marketing/M-05/blocked-1.png",
+          "alt": "M-05 blocker screenshot 1",
+          "caption": "M-05 dev environment state (screenshot 1)"
+        },
+        {
+          "type": "image",
+          "src": "assets/v1/marketing/M-05/blocked-2.png",
+          "alt": "M-05 blocker screenshot 2",
+          "caption": "M-05 dev environment state (screenshot 2)"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "item-m-06",
+      "eyebrow": "M-06 · Social Inbox · Merged to dev · BLOCKED",
+      "title": "M-06 — Unified social inbox (Facebook and Instagram first)",
+      "toc_label": "M-06 [Blocked]: Unified social inbox (Facebook and Ins…",
+      "tone": "danger",
+      "lead": "Blocked in Account 1 dev:",
+      "text": "Opening /marketing/inbox returns \"Request failed with status code 500\" and displays \"No Facebook or Instagram messages in this view. Connect a Page or Instagram account, then sync.\" Meta (Facebook and Instagram) OAuth credentials are not connected in Account 1 dev (/settings shows both as \"Not connected\"), so inbound sync, replies, and AI-drafted responses cannot be demonstrated live."
+    },
+    {
+      "type": "media",
+      "toc": false,
+      "nav": false,
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "image",
+          "src": "assets/v1/marketing/M-06/blocked-1.png",
+          "alt": "M-06 blocker screenshot 1",
+          "caption": "M-06 dev environment state (screenshot 1)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-07",
+      "eyebrow": "M-07 · Campaigns · Merged to dev",
+      "title": "M-07 — Campaign builder reliability (rolled-up bugs)",
+      "toc_label": "M-07: Campaign builder reliability (rolled-up bugs)",
+      "lead": "Open `/marketing/campaigns`, filter across All Campaigns, Active Campaigns, and Draft / pending tabs, then open a campaign to step reliably through Overview, Campaign setup, Email, Social, Schedule, and Review tabs. — [Open / download video](assets/v1/marketing/M-07/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-07/demo.mp4",
+          "caption": "M-07 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-07/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-08",
+      "eyebrow": "M-08 · Forms & Automation · Merged to dev",
+      "title": "M-08 — Form submission starts an email sequence",
+      "toc_label": "M-08: Form submission starts an email sequence",
+      "lead": "Navigate to `/marketing/channels/web-content` and click New web content to build a form/landing page that enrolls submissions, then open `/marketing/channels/email` → Automated sequences to inspect the target email sequence. — [Open / download video](assets/v1/marketing/M-08/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-08/demo.mp4",
+          "caption": "M-08 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-08/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-09",
+      "eyebrow": "M-09 · Email Designer · Merged to dev",
+      "title": "M-09 — Email designer, templates and personalization tokens",
+      "toc_label": "M-09: Email designer, templates and personalization to…",
+      "lead": "Open `/marketing/channels/email`, click a draft email, and use the Email designer along with the Content, Properties (subject, sender, header/footer, custom signature, mailing address), and Personalization tabs to insert merge tokens. — [Open / download video](assets/v1/marketing/M-09/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-09/demo.mp4",
+          "caption": "M-09 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-09/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-10",
+      "eyebrow": "M-10 · Segments & Contacts · Shipped",
+      "title": "M-10 — Segments and contact upload, plus \"Add to campaign\" actions",
+      "toc_label": "M-10: Segments and contact upload, plus \"Add to campai…",
+      "lead": "Use `/marketing/segments` to manage segments and trigger Create campaign or Export, `/marketing/lead-capture` to Create segment or Start a campaign from captured leads, and `/admin/imports` to upload contacts. — [Open / download video](assets/v1/marketing/M-10/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-10/demo.mp4",
+          "caption": "M-10 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-10/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-11",
+      "eyebrow": "M-11 · Email Sequences · Shipped",
+      "title": "M-11 — Linear drip sequences (email, wait, email)",
+      "toc_label": "M-11: Linear drip sequences (email, wait, email)",
+      "lead": "Open `/marketing/channels/email`, switch to the Automated sequences tab, and open an email drip campaign (or click New email automation) to configure linear email → wait → email drip steps. — [Open / download video](assets/v1/marketing/M-11/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-11/demo.mp4",
+          "caption": "M-11 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-11/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-12",
+      "eyebrow": "M-12 · Forms & Landing Pages · Shipped",
+      "title": "M-12 — Forms and landing pages with UTM capture",
+      "toc_label": "M-12: Forms and landing pages with UTM capture",
+      "lead": "Open `/marketing/lead-capture` and click Create landing page, or manage published forms and landing pages with UTM tracking under `/marketing/channels/web-content`. — [Open / download video](assets/v1/marketing/M-12/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-12/demo.mp4",
+          "caption": "M-12 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-12/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-13",
+      "eyebrow": "M-13 · Email Compliance · Shipped",
+      "title": "M-13 — Pre-send unsubscribe and suppression",
+      "toc_label": "M-13: Pre-send unsubscribe and suppression",
+      "lead": "Open a marketing email under `/marketing/channels/email` to verify the built-in Unsubscribe · Manage preferences footer link, required Mailing address compliance field under Properties, and pre-send Excluded recipients suppression summary on the Review tab. — [Open / download video](assets/v1/marketing/M-13/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-13/demo.mp4",
+          "caption": "M-13 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-13/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "id": "item-m-14",
+      "eyebrow": "M-14 · Billing & Credits · Merged to dev · BLOCKED",
+      "title": "M-14 — Credits for Marketing activities (email 10 per credit, social reply 10 per credit, AI-drafted reply, social sync 100 matched messages per credit)",
+      "toc_label": "M-14 [Blocked]: Credits for Marketing activities (emai…",
+      "tone": "danger",
+      "lead": "Blocked in Account 1 dev:",
+      "text": "Marketing credit metering (email send 10/credit, social reply 10/credit, AI-drafted reply, social sync 100 matched messages/credit) is implemented in backend services (PR #2770), but Account 1 dev has \"No plan\" on /admin/billing with no live credit-usage ledger or marketing credit-rate breakdown screen in the UI. Rates are also still pending Chris's sign-off before production."
+    },
+    {
+      "type": "media",
+      "toc": false,
+      "nav": false,
+      "columns": 2,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "image",
+          "src": "assets/v1/marketing/M-14/blocked-1.png",
+          "alt": "M-14 blocker screenshot 1",
+          "caption": "M-14 dev environment state (screenshot 1)"
+        },
+        {
+          "type": "image",
+          "src": "assets/v1/marketing/M-14/blocked-2.png",
+          "alt": "M-14 blocker screenshot 2",
+          "caption": "M-14 dev environment state (screenshot 2)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-15",
+      "eyebrow": "M-15 · Marketing Cleanup · Merged to dev",
+      "title": "M-15 — Hide SMS, PPC and Ads; remove demo data from segment and social screens",
+      "toc_label": "M-15: Hide SMS, PPC and Ads; remove demo data from seg…",
+      "lead": "Verify `/marketing/calendar` displays only Emails and Social channels (no SMS, PPC, or Ads), `/marketing/segments` and `/marketing/channels/social` show real account data with demo data removed, and legacy routes like `/marketing/channels/sms` return Screen Not Found. — [Open / download video](assets/v1/marketing/M-15/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-15/demo.mp4",
+          "caption": "M-15 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-15/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-16",
+      "eyebrow": "M-16 · Marketing Dashboard · Merged to dev",
+      "title": "M-16 — Fixed marketing dashboard (funnel, channel attribution)",
+      "toc_label": "M-16: Fixed marketing dashboard (funnel, channel attri…",
+      "lead": "Open `/marketing/dashboard` to view the fixed Marketing Dashboard with date range filtering, Channel performance attribution, and the Captured → Engaged → Qualified funnel. — [Open / download video](assets/v1/marketing/M-16/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-16/demo.mp4",
+          "caption": "M-16 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-16/demo.mp4)"
+        }
       ]
     }
   ]
