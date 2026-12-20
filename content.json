@@ -2,7 +2,7 @@
   "site": {
     "title": "Enterprise CRM — Marketing V1 Demo Catalog",
     "brand": "Enterprise · Marketing V1 Demos",
-    "description": "Video walkthroughs and dev blocker reports for all 16 Marketing V1 Done features on account1.enterprisecrmdev.com.",
+    "description": "Video walkthroughs and dev blocker reports for all 17 Marketing V1 Done features on account1.enterprisecrmdev.com.",
     "toc": true,
     "toc_title": "Marketing V1 Features",
     "theme": {
@@ -27,19 +27,19 @@
       "items": [
         {
           "label": "Total V1 Done",
-          "value": "16",
+          "value": "17",
           "detail": "Shipped + Merged to dev in Notion Marketing Backlog",
           "tone": "accent"
         },
         {
           "label": "Demos Recorded",
-          "value": "12",
+          "value": "14",
           "detail": "1280×720 H.264 MP4 walkthroughs in Account 1 dev",
           "tone": "success"
         },
         {
           "label": "Blocked in Dev",
-          "value": "4",
+          "value": "3",
           "detail": "Documented with screenshots & exact environment blockers",
           "tone": "danger"
         }
@@ -49,7 +49,7 @@
       "type": "table",
       "id": "catalog-index",
       "eyebrow": "Index",
-      "title": "Marketing V1 Done — All 16 Features",
+      "title": "Marketing V1 Done — All 17 Features",
       "filter": true,
       "filters": [
         "Backlog Status",
@@ -336,12 +336,12 @@
             "tone": "info"
           },
           {
-            "text": "Blocked",
-            "tone": "danger"
+            "text": "Recorded",
+            "tone": "success"
           },
           {
-            "text": "See blocker",
-            "href": "#item-m-14"
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-14/demo.mp4"
           }
         ],
         [
@@ -382,6 +382,26 @@
           {
             "text": "Watch MP4",
             "href": "assets/v1/marketing/M-16/demo.mp4"
+          }
+        ],
+        [
+          {
+            "text": "M-24",
+            "href": "#item-m-24"
+          },
+          "Marketing launch calendar bulk import, review, and approval (social posts + unified calendarItems)",
+          "Marketing Calendar",
+          {
+            "text": "Merged to dev",
+            "tone": "info"
+          },
+          {
+            "text": "Recorded",
+            "tone": "success"
+          },
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-24/demo.mp4"
           }
         ]
       ]
@@ -507,20 +527,26 @@
       "toc_label": "M-06 [Blocked]: Unified social inbox (Facebook and Ins…",
       "tone": "danger",
       "lead": "Blocked in Account 1 dev:",
-      "text": "Opening /marketing/inbox returns \"Request failed with status code 500\" and displays \"No Facebook or Instagram messages in this view. Connect a Page or Instagram account, then sync.\" Meta (Facebook and Instagram) OAuth credentials are not connected in Account 1 dev (/settings shows both as \"Not connected\"), so inbound sync, replies, and AI-drafted responses cannot be demonstrated live."
+      "text": "Re-checked Dec 20, 2026 after follow-up PR #3168 (merged as e3752fb) deployed to dev. The HTTP 500 on `/marketing/inbox` is fixed: the inbox list and sync-all calls now return HTTP 200, and the page loads cleanly for the Account Representative with \"No Facebook or Instagram messages in this view. Try sync or pick another filter.\" The dedicated connect empty state did not appear, because the inbox list reports `connections.instagram: true` for Account 1, while sync-all reports a syncError that the Instagram access token session was invalidated. Live Facebook/Instagram comments and direct messages still require working sandbox Meta OAuth credentials, so inbound sync, replies, and AI-drafted responses cannot be demonstrated live yet."
     },
     {
       "type": "media",
       "toc": false,
       "nav": false,
-      "columns": 1,
+      "columns": 2,
       "ratio": "16/9",
       "items": [
         {
           "type": "image",
           "src": "assets/v1/marketing/M-06/blocked-1.png",
           "alt": "M-06 blocker screenshot 1",
-          "caption": "M-06 dev environment state (screenshot 1)"
+          "caption": "M-06 earlier dev state (HTTP 500 on /marketing/inbox, before PR #3168)"
+        },
+        {
+          "type": "image",
+          "src": "assets/v1/marketing/M-06/blocked-2.png",
+          "alt": "M-06 post-PR-3168 screenshot",
+          "caption": "M-06 on Dec 20, 2026 after PR #3168: /marketing/inbox loads without the 500 and shows the empty inbox (live Meta comments/DMs still need sandbox Meta credentials)"
         }
       ]
     },
@@ -644,33 +670,19 @@
       ]
     },
     {
-      "type": "callout",
-      "id": "item-m-14",
-      "eyebrow": "M-14 · Billing & Credits · Merged to dev · BLOCKED",
-      "title": "M-14 — Credits for Marketing activities (email 10 per credit, social reply 10 per credit, AI-drafted reply, social sync 100 matched messages per credit)",
-      "toc_label": "M-14 [Blocked]: Credits for Marketing activities (emai…",
-      "tone": "danger",
-      "lead": "Blocked in Account 1 dev:",
-      "text": "Marketing credit metering (email send 10/credit, social reply 10/credit, AI-drafted reply, social sync 100 matched messages/credit) is implemented in backend services (PR #2770), but Account 1 dev has \"No plan\" on /admin/billing with no live credit-usage ledger or marketing credit-rate breakdown screen in the UI. Rates are also still pending Chris's sign-off before production."
-    },
-    {
       "type": "media",
-      "toc": false,
-      "nav": false,
-      "columns": 2,
+      "id": "item-m-14",
+      "eyebrow": "M-14 · Billing & Credits · Merged to dev",
+      "title": "M-14 — Credits for Marketing activities (email 10 per credit, social reply 10 per credit, AI-drafted reply, social sync 100 matched messages per credit)",
+      "toc_label": "M-14: Credits for Marketing activities (email 10 pe…",
+      "lead": "As Administrator, open `/admin/billing` to see the live credit balance (credits available, included credits used), then click **View usage details** to open `/admin/billing/usage`. That page shows the **Marketing activity rates**, the **Marketing credit usage** breakdown by activity (Email sent, Social post published, Social reply sent, Social inbound sync, AI social reply draft), and the **Recent marketing credits** ledger, followed by Usage history. Back on `/admin/billing`, click **Add card**: the portal session returns HTTP 200 and opens Stripe Sandbox Checkout (\"Enterprise Marketplace Ltd. · Sandbox\"). No card was entered or saved. Note: Account 1 has no marketing credits spent yet this billing period, so the breakdown and ledger show zeros / an empty state. Marketing credit rates still await Chris's sign-off before production. — [Open / download video](assets/v1/marketing/M-14/demo.mp4)",
+      "columns": 1,
       "ratio": "16/9",
       "items": [
         {
-          "type": "image",
-          "src": "assets/v1/marketing/M-14/blocked-1.png",
-          "alt": "M-14 blocker screenshot 1",
-          "caption": "M-14 dev environment state (screenshot 1)"
-        },
-        {
-          "type": "image",
-          "src": "assets/v1/marketing/M-14/blocked-2.png",
-          "alt": "M-14 blocker screenshot 2",
-          "caption": "M-14 dev environment state (screenshot 2)"
+          "type": "video",
+          "src": "assets/v1/marketing/M-14/demo.mp4",
+          "caption": "M-14 demo recorded on account1.enterprisecrmdev.com (Administrator) · [Open / download MP4](assets/v1/marketing/M-14/demo.mp4)"
         }
       ]
     },
@@ -705,6 +717,23 @@
           "type": "video",
           "src": "assets/v1/marketing/M-16/demo.mp4",
           "caption": "M-16 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-16/demo.mp4)"
+        }
+      ]
+    },
+    {
+      "type": "media",
+      "id": "item-m-24",
+      "eyebrow": "M-24 · Marketing Calendar · Merged to dev",
+      "title": "M-24 — Marketing launch calendar bulk import, review, and approval (social posts + unified calendarItems)",
+      "toc_label": "M-24: Marketing launch calendar bulk import, review…",
+      "lead": "As Account Representative, open `/marketing/calendar` to see the launch calendar. Switch between the **All channels** aggregate, **Emails**, **Launch items**, **Backlog** (undated items listing) and **Social** tabs. On the **Social** tab, open the **Status** review filter (All reviewable, Pending approval, Draft, Scheduled) to focus on items awaiting review. Click **New social post** to open the social post detail flyout, which shows the **Draft** status and the **Approve** action (the flyout was closed with Cancel, nothing was approved). Note: Account 1 dev has no bulk-imported launch schedule yet. The only draft social post (\"V1 demo - launch calendar draft (M-24)\", created for this check) was saved without a scheduled date, so it does not appear on the calendar grid or in the Backlog, and the calendar grid and Backlog are shown empty. Bulk import itself is an API (`POST /api/marketing/social/posts/bulk-import` and `/api/data/calendar/items/bulk`), with no upload button on the calendar. — [Open / download video](assets/v1/marketing/M-24/demo.mp4)",
+      "columns": 1,
+      "ratio": "16/9",
+      "items": [
+        {
+          "type": "video",
+          "src": "assets/v1/marketing/M-24/demo.mp4",
+          "caption": "M-24 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-24/demo.mp4)"
         }
       ]
     }

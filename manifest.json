@@ -1,7 +1,7 @@
 {
   "version": "v1",
   "product": "marketing",
-  "updated_at": "2026-12-20T09:30:56.961Z",
+  "updated_at": "2026-12-20T16:15:24.782028Z",
   "features": {
     "M-01": {
       "id": "M-01",
@@ -72,10 +72,12 @@
       "demo_status": "blocked",
       "video_path": null,
       "screenshots": [
-        "assets/v1/marketing/M-06/blocked-1.png"
+        "assets/v1/marketing/M-06/blocked-1.png",
+        "assets/v1/marketing/M-06/blocked-2.png"
       ],
-      "blocker_reason": "Opening /marketing/inbox returns \"Request failed with status code 500\" and displays \"No Facebook or Instagram messages in this view. Connect a Page or Instagram account, then sync.\" Meta (Facebook and Instagram) OAuth credentials are not connected in Account 1 dev (/settings shows both as \"Not connected\"), so inbound sync, replies, and AI-drafted responses cannot be demonstrated live.",
-      "recorded_at": "2026-12-20T09:28:18.478Z"
+      "blocker_reason": "Re-checked Dec 20, 2026 after follow-up PR #3168 (merged as e3752fb) deployed to dev. The HTTP 500 on `/marketing/inbox` is fixed: the inbox list and sync-all calls now return HTTP 200, and the page loads cleanly for the Account Representative with \"No Facebook or Instagram messages in this view. Try sync or pick another filter.\" The dedicated connect empty state did not appear, because the inbox list reports `connections.instagram: true` for Account 1, while sync-all reports a syncError that the Instagram access token session was invalidated. Live Facebook/Instagram comments and direct messages still require working sandbox Meta OAuth credentials, so inbound sync, replies, and AI-drafted responses cannot be demonstrated live yet.",
+      "recorded_at": "2026-12-20T16:15:24.782028Z",
+      "workspace": "Account Representative"
     },
     "M-07": {
       "id": "M-07",
@@ -159,14 +161,13 @@
       "title": "Credits for Marketing activities (email 10 per credit, social reply 10 per credit, AI-drafted reply, social sync 100 matched messages per credit)",
       "module": "Billing & Credits",
       "backlog_status": "Merged to dev",
-      "demo_status": "blocked",
-      "video_path": null,
-      "screenshots": [
-        "assets/v1/marketing/M-14/blocked-1.png",
-        "assets/v1/marketing/M-14/blocked-2.png"
-      ],
-      "blocker_reason": "Marketing credit metering (email send 10/credit, social reply 10/credit, AI-drafted reply, social sync 100 matched messages/credit) is implemented in backend services (PR #2770), but Account 1 dev has \"No plan\" on /admin/billing with no live credit-usage ledger or marketing credit-rate breakdown screen in the UI. Rates are also still pending Chris's sign-off before production.",
-      "recorded_at": "2026-12-20T09:30:29.246Z"
+      "demo_status": "recorded",
+      "video_path": "assets/v1/marketing/M-14/demo.mp4",
+      "screenshots": [],
+      "blocker_reason": null,
+      "recorded_at": "2026-12-20T16:15:24.782028Z",
+      "workspace": "Administrator",
+      "context_note": "Recorded after PR #3174 (0f70493) and PR #3186 (f5eb100) deployed and test-mode STRIPE_SECRET_KEY was configured on dev. Shows /admin/billing credit balance, /admin/billing/usage Marketing credit usage breakdown and Recent marketing credits ledger, and Add card opening Stripe Sandbox Checkout (portal-session HTTP 200). No marketing credits spent yet this period, so breakdown/ledger show zeros/empty. No card entered."
     },
     "M-15": {
       "id": "M-15",
@@ -189,6 +190,23 @@
       "screenshots": [],
       "blocker_reason": null,
       "recorded_at": "2026-12-20T09:30:56.961Z"
+    },
+    "M-24": {
+      "id": "M-24",
+      "title": "Marketing launch calendar bulk import, review, and approval (social posts + unified calendarItems)",
+      "module": "Marketing Calendar",
+      "backlog_status": "Merged to dev",
+      "demo_status": "recorded",
+      "video_path": "assets/v1/marketing/M-24/demo.mp4",
+      "screenshots": [],
+      "blocker_reason": null,
+      "recorded_at": "2026-12-20T16:15:24.782028Z",
+      "workspace": "Account Representative",
+      "context_note": "PRs #3173 (4d1b34a) and #3172 (19a5ede). Walkthrough of calendar tabs, Social review filter, Backlog listing and the Draft social post flyout with Approve. No launch schedule imported into Account 1 yet; grid and Backlog empty."
     }
-  }
+  },
+  "repo": "seanfuture/enterprise-v1-demos-marketing",
+  "page_url": "https://seanfuture.github.io/enterprise-v1-demos-marketing/",
+  "environment": "https://account1.enterprisecrmdev.com",
+  "workspace": "Account Representative (Administrator for /admin/billing)"
 }
