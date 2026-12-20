@@ -684,7 +684,8 @@
           "src": "assets/v1/marketing/M-14/demo.mp4",
           "caption": "M-14 demo recorded on account1.enterprisecrmdev.com (Administrator) · [Open / download MP4](assets/v1/marketing/M-14/demo.mp4)"
         }
-      ]
+      ],
+      "text": "As Administrator, open `/admin/billing` to see the live credit balance (credits available, included credits used), then click **View usage details** to open `/admin/billing/usage`. That page shows the **Marketing activity rates**, the **Marketing credit usage** breakdown by activity (Email sent, Social post published, Social reply sent, Social inbound sync, AI social reply draft), and the **Recent marketing credits** ledger, followed by Usage history. Back on `/admin/billing`, click **Add card**: the portal session returns HTTP 200 and opens Stripe Sandbox Checkout (\"Enterprise Marketplace Ltd. · Sandbox\"). No card was entered or saved. Note: Account 1 has no marketing credits spent yet this billing period, so the breakdown and ledger show zeros / an empty state. Marketing credit rates still await Chris's sign-off before production. — [Open / download video](assets/v1/marketing/M-14/demo.mp4)"
     },
     {
       "type": "media",
@@ -735,7 +736,8 @@
           "src": "assets/v1/marketing/M-24/demo.mp4",
           "caption": "M-24 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-24/demo.mp4)"
         }
-      ]
+      ],
+      "text": "As Account Representative, open `/marketing/calendar` to see the launch calendar. Switch between the **All channels** aggregate, **Emails**, **Launch items**, **Backlog** (undated items listing) and **Social** tabs. On the **Social** tab, open the **Status** review filter (All reviewable, Pending approval, Draft, Scheduled) to focus on items awaiting review. Click **New social post** to open the social post detail flyout, which shows the **Draft** status and the **Approve** action (the flyout was closed with Cancel, nothing was approved). Note: Account 1 dev has no bulk-imported launch schedule yet. The only draft social post (\"V1 demo - launch calendar draft (M-24)\", created for this check) was saved without a scheduled date, so it does not appear on the calendar grid or in the Backlog, and the calendar grid and Backlog are shown empty. Bulk import itself is an API (`POST /api/marketing/social/posts/bulk-import` and `/api/data/calendar/items/bulk`), with no upload button on the calendar. — [Open / download video](assets/v1/marketing/M-24/demo.mp4)"
     }
   ]
 }
