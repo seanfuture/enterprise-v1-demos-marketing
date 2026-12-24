@@ -33,13 +33,13 @@
         },
         {
           "label": "Demos Recorded",
-          "value": "15",
+          "value": "16",
           "detail": "1280\u00d7720 H.264 MP4 walkthroughs in Account 1 dev",
           "tone": "success"
         },
         {
           "label": "Blocked in Dev",
-          "value": "2",
+          "value": "1",
           "detail": "Documented with screenshots & exact environment blockers",
           "tone": "danger"
         }
@@ -76,8 +76,8 @@
             "tone": "info"
           },
           {
-            "text": "Blocked",
-            "tone": "danger"
+            "text": "Recorded",
+            "tone": "success"
           },
           "[Watch \u2193](#item-m-01)"
         ],
@@ -173,13 +173,10 @@
             "tone": "info"
           },
           {
-            "text": "Blocked",
-            "tone": "danger"
+            "text": "Recorded",
+            "tone": "success"
           },
-          {
-            "text": "See blocker",
-            "href": "#item-m-06"
-          }
+          "[Watch \u2193](#item-m-06)"
         ],
         [
           {
@@ -503,33 +500,19 @@
       ]
     },
     {
-      "type": "callout",
-      "id": "item-m-06",
-      "eyebrow": "M-06 \u00b7 Social Inbox \u00b7 Merged to dev \u00b7 BLOCKED",
-      "title": "M-06 \u2014 Unified social inbox (Facebook and Instagram first)",
-      "toc_label": "M-06 [Blocked]: Unified social inbox (Facebook and Ins\u2026",
-      "tone": "danger",
-      "lead": "Blocked in Account 1 dev:",
-      "text": "Re-checked Dec 20, 2026 after follow-up PR #3168 (merged as e3752fb) deployed to dev. The HTTP 500 on `/marketing/inbox` is fixed: the inbox list and sync-all calls now return HTTP 200, and the page loads cleanly for the Account Representative with \"No Facebook or Instagram messages in this view. Try sync or pick another filter.\" The dedicated connect empty state did not appear, because the inbox list reports `connections.instagram: true` for Account 1, while sync-all reports a syncError that the Instagram access token session was invalidated. Live Facebook/Instagram comments and direct messages still require working sandbox Meta OAuth credentials, so inbound sync, replies, and AI-drafted responses cannot be demonstrated live yet."
-    },
-    {
       "type": "media",
-      "toc": false,
-      "nav": false,
-      "columns": 2,
+      "id": "item-m-06",
+      "eyebrow": "M-06 \u00b7 Social Inbox \u00b7 Merged to dev",
+      "title": "M-06 \u2014 Unified social inbox (Facebook and Instagram first)",
+      "toc_label": "M-06: Unified social inbox (Facebook and Instagram first)",
+      "lead": "Verified live on account1.enterprisecrmdev.com with Meta Business App OAuth connected to the TryEnterprise Facebook Page: `/marketing/inbox` automatically syncs live Facebook comments (`POST /api/marketing/social/inbox/sync-all` and `inbox/list` HTTP 200), displays the conversation thread alongside the CRM contact panel, and sends a live outbound reply back to Facebook that immediately appears in the thread as `You \u00b7 Reply`. \u2014 [Open / download video](assets/v1/marketing/M-06/demo.mp4)",
+      "columns": 1,
       "ratio": "16/9",
       "items": [
         {
-          "type": "image",
-          "src": "assets/v1/marketing/M-06/blocked-1.png",
-          "alt": "M-06 blocker screenshot 1",
-          "caption": "M-06 earlier dev state (HTTP 500 on /marketing/inbox, before PR #3168)"
-        },
-        {
-          "type": "image",
-          "src": "assets/v1/marketing/M-06/blocked-2.png",
-          "alt": "M-06 post-PR-3168 screenshot",
-          "caption": "M-06 on Dec 20, 2026 after PR #3168: /marketing/inbox loads without the 500 and shows the empty inbox (live Meta comments/DMs still need sandbox Meta credentials)"
+          "type": "video",
+          "src": "assets/v1/marketing/M-06/demo.mp4",
+          "caption": "M-06 live walkthrough in Account 1 dev (Account Representative workspace) \u2014 19s, 1280\u00d7720 H.264"
         }
       ]
     },

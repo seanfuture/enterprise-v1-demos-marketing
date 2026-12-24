@@ -65,14 +65,14 @@
       "title": "Unified social inbox (Facebook and Instagram first)",
       "module": "Social Inbox",
       "backlog_status": "Merged to dev",
-      "demo_status": "blocked",
-      "video_path": null,
+      "demo_status": "recorded",
+      "video_path": "assets/v1/marketing/M-06/demo.mp4",
       "screenshots": [
         "assets/v1/marketing/M-06/blocked-1.png",
         "assets/v1/marketing/M-06/blocked-2.png"
       ],
-      "blocker_reason": "Re-checked Dec 20, 2026 after follow-up PR #3168 (merged as e3752fb) deployed to dev. The HTTP 500 on `/marketing/inbox` is fixed: the inbox list and sync-all calls now return HTTP 200, and the page loads cleanly for the Account Representative with \"No Facebook or Instagram messages in this view. Try sync or pick another filter.\" The dedicated connect empty state did not appear, because the inbox list reports `connections.instagram: true` for Account 1, while sync-all reports a syncError that the Instagram access token session was invalidated. Live Facebook/Instagram comments and direct messages still require working sandbox Meta OAuth credentials, so inbound sync, replies, and AI-drafted responses cannot be demonstrated live yet.",
-      "recorded_at": "2026-12-20T16:15:24.782028Z",
+      "blocker_reason": null,
+      "recorded_at": "2026-12-24T06:55:29.023492+00:00",
       "workspace": "Account Representative"
     },
     "M-07": {
