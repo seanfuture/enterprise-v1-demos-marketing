@@ -1,7 +1,7 @@
 {
   "site": {
-    "title": "Enterprise CRM — Marketing V1 Demo Catalog",
-    "brand": "Enterprise · Marketing V1 Demos",
+    "title": "Enterprise CRM \u2014 Marketing V1 Demo Catalog",
+    "brand": "Enterprise \u00b7 Marketing V1 Demos",
     "description": "Video walkthroughs and dev blocker reports for all 17 Marketing V1 Done features on account1.enterprisecrmdev.com.",
     "toc": true,
     "toc_title": "Marketing V1 Features",
@@ -10,14 +10,14 @@
       "accent": "#1f4fff"
     },
     "footer": {
-      "left": "Enterprise CRM · Marketing V1 Demo Catalog (account1.enterprisecrmdev.com)",
-      "right": "Recorded Dec 20, 2026 · Account Representative Workspace"
+      "left": "Enterprise CRM \u00b7 Marketing V1 Demo Catalog (account1.enterprisecrmdev.com)",
+      "right": "Recorded Dec 20, 2026 \u00b7 Account Representative Workspace"
     }
   },
   "sections": [
     {
       "type": "intro",
-      "title": "Enterprise CRM — Marketing V1 Demo Catalog",
+      "title": "Enterprise CRM \u2014 Marketing V1 Demo Catalog",
       "text": "Recorded walkthroughs and live blocker reports for every V1 Done item (`Shipped` and `Merged to dev`) in the Marketing backlog. Recorded on **December 20, 2026** in the real development environment (`https://account1.enterprisecrmdev.com`, Account 1, Account Representative workspace via `account1-rep@enterprisecrm.com`)."
     },
     {
@@ -33,13 +33,13 @@
         },
         {
           "label": "Demos Recorded",
-          "value": "14",
-          "detail": "1280×720 H.264 MP4 walkthroughs in Account 1 dev",
+          "value": "15",
+          "detail": "1280\u00d7720 H.264 MP4 walkthroughs in Account 1 dev",
           "tone": "success"
         },
         {
           "label": "Blocked in Dev",
-          "value": "3",
+          "value": "2",
           "detail": "Documented with screenshots & exact environment blockers",
           "tone": "danger"
         }
@@ -49,7 +49,7 @@
       "type": "table",
       "id": "catalog-index",
       "eyebrow": "Index",
-      "title": "Marketing V1 Done — All 17 Features",
+      "title": "Marketing V1 Done \u2014 All 17 Features",
       "filter": true,
       "filters": [
         "Backlog Status",
@@ -79,10 +79,7 @@
             "text": "Blocked",
             "tone": "danger"
           },
-          {
-            "text": "See blocker",
-            "href": "#item-m-01"
-          }
+          "[Watch \u2193](#item-m-01)"
         ],
         [
           {
@@ -407,93 +404,79 @@
       ]
     },
     {
-      "type": "callout",
-      "id": "item-m-01",
-      "eyebrow": "M-01 · Email · Merged to dev · BLOCKED",
-      "title": "M-01 — Send tracking data layer (a record per recipient and a snapshot of who was emailed)",
-      "toc_label": "M-01 [Blocked]: Send tracking data layer (a record per…",
-      "tone": "danger",
-      "lead": "Blocked in Account 1 dev:",
-      "text": "Email tracking signing key (MAILGUN_WEBHOOK_SIGNING_KEY) is not configured on account1.enterprisecrmdev.com. Account Settings (/admin/account-settings) explicitly warns: \"The email tracking signing key is not set on this server. Mail still sends. Open and click links are left out.\" Live Mailgun webhook delivery/open/click callbacks return 503, so per-recipient tracking events cannot be recorded live in dev."
-    },
-    {
       "type": "media",
-      "toc": false,
-      "nav": false,
-      "columns": 2,
+      "id": "item-m-01",
+      "eyebrow": "M-01 \u00b7 Email \u00b7 Merged to dev",
+      "title": "M-01 \u2014 Send tracking data layer (a record per recipient and a snapshot of who was emailed)",
+      "toc_label": "M-01: Send tracking data layer (a record per recipient\u2026",
+      "lead": "Verified live on account1.enterprisecrmdev.com with EMAIL_TRACKING_SECRET and MAILGUN_WEBHOOK_SIGNING_KEY configured: `/admin/account-settings` confirms \"Open tracking and click tracking are active\" with both toggles enabled, `/marketing/channels/email` displays per-send Recipients, Opens, Clicks, and Open Rate tracking, and sending a test email from Monthly Newsletter \u2014 June draft completes with Confirm send and a live \"Test sent\" confirmation. \u2014 [Open / download video](assets/v1/marketing/M-01/demo.mp4)",
+      "columns": 1,
       "ratio": "16/9",
       "items": [
         {
-          "type": "image",
-          "src": "assets/v1/marketing/M-01/blocked-1.png",
-          "alt": "M-01 blocker screenshot 1",
-          "caption": "M-01 dev environment state (screenshot 1)"
-        },
-        {
-          "type": "image",
-          "src": "assets/v1/marketing/M-01/blocked-2.png",
-          "alt": "M-01 blocker screenshot 2",
-          "caption": "M-01 dev environment state (screenshot 2)"
+          "type": "video",
+          "src": "assets/v1/marketing/M-01/demo.mp4",
+          "caption": "M-01 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-01/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-02",
-      "eyebrow": "M-02 · Email Analytics · Merged to dev",
-      "title": "M-02 — Real email analytics",
+      "eyebrow": "M-02 \u00b7 Email Analytics \u00b7 Merged to dev",
+      "title": "M-02 \u2014 Real email analytics",
       "toc_label": "M-02: Real email analytics",
-      "lead": "Open `/marketing/channels/email` to view per-email Recipients, Opens, Clicks, and Open Rate columns, visit `/marketing/emails` for Open Rate and CTR summary cards, and click an Active campaign in `/marketing/campaigns` to inspect the Overview funnel (Delivered, Bounced, Opens, Clicks, Conversions, Unsubscribes) and link/device/mail-service breakdowns. — [Open / download video](assets/v1/marketing/M-02/demo.mp4)",
+      "lead": "Open `/marketing/channels/email` to view per-email Recipients, Opens, Clicks, and Open Rate columns, visit `/marketing/emails` for Open Rate and CTR summary cards, and click an Active campaign in `/marketing/campaigns` to inspect the Overview funnel (Delivered, Bounced, Opens, Clicks, Conversions, Unsubscribes) and link/device/mail-service breakdowns. \u2014 [Open / download video](assets/v1/marketing/M-02/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-02/demo.mp4",
-          "caption": "M-02 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-02/demo.mp4)"
+          "caption": "M-02 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-02/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-03",
-      "eyebrow": "M-03 · Email / Audience · Merged to dev",
-      "title": "M-03 — Exclusion rules (open-pipeline leads, customers)",
+      "eyebrow": "M-03 \u00b7 Email / Audience \u00b7 Merged to dev",
+      "title": "M-03 \u2014 Exclusion rules (open-pipeline leads, customers)",
       "toc_label": "M-03: Exclusion rules (open-pipeline leads, customers)",
-      "lead": "Open `/marketing/channels/email`, click any draft email (such as Monthly Newsletter — June draft), switch to the Review tab, and inspect the Summary panel showing Selected recipients, Excluded recipients (enforcing open-pipeline lead and customer exclusions), and the Edit recipients dialog. — [Open / download video](assets/v1/marketing/M-03/demo.mp4)",
+      "lead": "Open `/marketing/channels/email`, click any draft email (such as Monthly Newsletter \u2014 June draft), switch to the Review tab, and inspect the Summary panel showing Selected recipients, Excluded recipients (enforcing open-pipeline lead and customer exclusions), and the Edit recipients dialog. \u2014 [Open / download video](assets/v1/marketing/M-03/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-03/demo.mp4",
-          "caption": "M-03 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-03/demo.mp4)"
+          "caption": "M-03 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-03/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-04",
-      "eyebrow": "M-04 · Email Deliverability · Merged to dev",
-      "title": "M-04 — Sending-domain authentication and deliverability (SPF/DKIM/DMARC)",
-      "toc_label": "M-04: Sending-domain authentication and deliverability…",
-      "lead": "Navigate to `/admin/sending-domains` to manage authenticated sending domains, check SPF/DKIM/DMARC verification status in the table, and click New sending domain to add and verify a custom domain. — [Open / download video](assets/v1/marketing/M-04/demo.mp4)",
+      "eyebrow": "M-04 \u00b7 Email Deliverability \u00b7 Merged to dev",
+      "title": "M-04 \u2014 Sending-domain authentication and deliverability (SPF/DKIM/DMARC)",
+      "toc_label": "M-04: Sending-domain authentication and deliverability\u2026",
+      "lead": "Navigate to `/admin/sending-domains` to manage authenticated sending domains, check SPF/DKIM/DMARC verification status in the table, and click New sending domain to add and verify a custom domain. \u2014 [Open / download video](assets/v1/marketing/M-04/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-04/demo.mp4",
-          "caption": "M-04 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-04/demo.mp4)"
+          "caption": "M-04 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-04/demo.mp4)"
         }
       ]
     },
     {
       "type": "callout",
       "id": "item-m-05",
-      "eyebrow": "M-05 · Social Publishing · Merged to dev · BLOCKED",
-      "title": "M-05 — Social publishing on Facebook, Instagram, LinkedIn and X, with live testing and private-media fix",
-      "toc_label": "M-05 [Blocked]: Social publishing on Facebook, Instagr…",
+      "eyebrow": "M-05 \u00b7 Social Publishing \u00b7 Merged to dev \u00b7 BLOCKED",
+      "title": "M-05 \u2014 Social publishing on Facebook, Instagram, LinkedIn and X, with live testing and private-media fix",
+      "toc_label": "M-05 [Blocked]: Social publishing on Facebook, Instagr\u2026",
       "tone": "danger",
       "lead": "Blocked in Account 1 dev:",
       "text": "No live social OAuth accounts (Facebook, Instagram, LinkedIn, or X) are connected in Account 1 dev (/settings shows all four as \"Not connected\", and SOCIAL_LIVE_* credentials are not configured). Existing test post in /marketing/channels/social shows status \"Failed\", so live cross-platform publishing and private-media delivery cannot be demonstrated end-to-end."
@@ -522,9 +505,9 @@
     {
       "type": "callout",
       "id": "item-m-06",
-      "eyebrow": "M-06 · Social Inbox · Merged to dev · BLOCKED",
-      "title": "M-06 — Unified social inbox (Facebook and Instagram first)",
-      "toc_label": "M-06 [Blocked]: Unified social inbox (Facebook and Ins…",
+      "eyebrow": "M-06 \u00b7 Social Inbox \u00b7 Merged to dev \u00b7 BLOCKED",
+      "title": "M-06 \u2014 Unified social inbox (Facebook and Instagram first)",
+      "toc_label": "M-06 [Blocked]: Unified social inbox (Facebook and Ins\u2026",
       "tone": "danger",
       "lead": "Blocked in Account 1 dev:",
       "text": "Re-checked Dec 20, 2026 after follow-up PR #3168 (merged as e3752fb) deployed to dev. The HTTP 500 on `/marketing/inbox` is fixed: the inbox list and sync-all calls now return HTTP 200, and the page loads cleanly for the Account Representative with \"No Facebook or Instagram messages in this view. Try sync or pick another filter.\" The dedicated connect empty state did not appear, because the inbox list reports `connections.instagram: true` for Account 1, while sync-all reports a syncError that the Instagram access token session was invalidated. Live Facebook/Instagram comments and direct messages still require working sandbox Meta OAuth credentials, so inbound sync, replies, and AI-drafted responses cannot be demonstrated live yet."
@@ -553,191 +536,191 @@
     {
       "type": "media",
       "id": "item-m-07",
-      "eyebrow": "M-07 · Campaigns · Merged to dev",
-      "title": "M-07 — Campaign builder reliability (rolled-up bugs)",
+      "eyebrow": "M-07 \u00b7 Campaigns \u00b7 Merged to dev",
+      "title": "M-07 \u2014 Campaign builder reliability (rolled-up bugs)",
       "toc_label": "M-07: Campaign builder reliability (rolled-up bugs)",
-      "lead": "Open `/marketing/campaigns`, filter across All Campaigns, Active Campaigns, and Draft / pending tabs, then open a campaign to step reliably through Overview, Campaign setup, Email, Social, Schedule, and Review tabs. — [Open / download video](assets/v1/marketing/M-07/demo.mp4)",
+      "lead": "Open `/marketing/campaigns`, filter across All Campaigns, Active Campaigns, and Draft / pending tabs, then open a campaign to step reliably through Overview, Campaign setup, Email, Social, Schedule, and Review tabs. \u2014 [Open / download video](assets/v1/marketing/M-07/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-07/demo.mp4",
-          "caption": "M-07 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-07/demo.mp4)"
+          "caption": "M-07 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-07/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-08",
-      "eyebrow": "M-08 · Forms & Automation · Merged to dev",
-      "title": "M-08 — Form submission starts an email sequence",
+      "eyebrow": "M-08 \u00b7 Forms & Automation \u00b7 Merged to dev",
+      "title": "M-08 \u2014 Form submission starts an email sequence",
       "toc_label": "M-08: Form submission starts an email sequence",
-      "lead": "Navigate to `/marketing/channels/web-content` and click New web content to build a form/landing page that enrolls submissions, then open `/marketing/channels/email` → Automated sequences to inspect the target email sequence. — [Open / download video](assets/v1/marketing/M-08/demo.mp4)",
+      "lead": "Navigate to `/marketing/channels/web-content` and click New web content to build a form/landing page that enrolls submissions, then open `/marketing/channels/email` \u2192 Automated sequences to inspect the target email sequence. \u2014 [Open / download video](assets/v1/marketing/M-08/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-08/demo.mp4",
-          "caption": "M-08 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-08/demo.mp4)"
+          "caption": "M-08 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-08/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-09",
-      "eyebrow": "M-09 · Email Designer · Merged to dev",
-      "title": "M-09 — Email designer, templates and personalization tokens",
-      "toc_label": "M-09: Email designer, templates and personalization to…",
-      "lead": "Open `/marketing/channels/email`, click a draft email, and use the Email designer along with the Content, Properties (subject, sender, header/footer, custom signature, mailing address), and Personalization tabs to insert merge tokens. — [Open / download video](assets/v1/marketing/M-09/demo.mp4)",
+      "eyebrow": "M-09 \u00b7 Email Designer \u00b7 Merged to dev",
+      "title": "M-09 \u2014 Email designer, templates and personalization tokens",
+      "toc_label": "M-09: Email designer, templates and personalization to\u2026",
+      "lead": "Open `/marketing/channels/email`, click a draft email, and use the Email designer along with the Content, Properties (subject, sender, header/footer, custom signature, mailing address), and Personalization tabs to insert merge tokens. \u2014 [Open / download video](assets/v1/marketing/M-09/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-09/demo.mp4",
-          "caption": "M-09 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-09/demo.mp4)"
+          "caption": "M-09 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-09/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-10",
-      "eyebrow": "M-10 · Segments & Contacts · Shipped",
-      "title": "M-10 — Segments and contact upload, plus \"Add to campaign\" actions",
-      "toc_label": "M-10: Segments and contact upload, plus \"Add to campai…",
-      "lead": "Use `/marketing/segments` to manage segments and trigger Create campaign or Export, `/marketing/lead-capture` to Create segment or Start a campaign from captured leads, and `/admin/imports` to upload contacts. — [Open / download video](assets/v1/marketing/M-10/demo.mp4)",
+      "eyebrow": "M-10 \u00b7 Segments & Contacts \u00b7 Shipped",
+      "title": "M-10 \u2014 Segments and contact upload, plus \"Add to campaign\" actions",
+      "toc_label": "M-10: Segments and contact upload, plus \"Add to campai\u2026",
+      "lead": "Use `/marketing/segments` to manage segments and trigger Create campaign or Export, `/marketing/lead-capture` to Create segment or Start a campaign from captured leads, and `/admin/imports` to upload contacts. \u2014 [Open / download video](assets/v1/marketing/M-10/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-10/demo.mp4",
-          "caption": "M-10 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-10/demo.mp4)"
+          "caption": "M-10 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-10/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-11",
-      "eyebrow": "M-11 · Email Sequences · Shipped",
-      "title": "M-11 — Linear drip sequences (email, wait, email)",
+      "eyebrow": "M-11 \u00b7 Email Sequences \u00b7 Shipped",
+      "title": "M-11 \u2014 Linear drip sequences (email, wait, email)",
       "toc_label": "M-11: Linear drip sequences (email, wait, email)",
-      "lead": "Open `/marketing/channels/email`, switch to the Automated sequences tab, and open an email drip campaign (or click New email automation) to configure linear email → wait → email drip steps. — [Open / download video](assets/v1/marketing/M-11/demo.mp4)",
+      "lead": "Open `/marketing/channels/email`, switch to the Automated sequences tab, and open an email drip campaign (or click New email automation) to configure linear email \u2192 wait \u2192 email drip steps. \u2014 [Open / download video](assets/v1/marketing/M-11/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-11/demo.mp4",
-          "caption": "M-11 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-11/demo.mp4)"
+          "caption": "M-11 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-11/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-12",
-      "eyebrow": "M-12 · Forms & Landing Pages · Shipped",
-      "title": "M-12 — Forms and landing pages with UTM capture",
+      "eyebrow": "M-12 \u00b7 Forms & Landing Pages \u00b7 Shipped",
+      "title": "M-12 \u2014 Forms and landing pages with UTM capture",
       "toc_label": "M-12: Forms and landing pages with UTM capture",
-      "lead": "Open `/marketing/lead-capture` and click Create landing page, or manage published forms and landing pages with UTM tracking under `/marketing/channels/web-content`. — [Open / download video](assets/v1/marketing/M-12/demo.mp4)",
+      "lead": "Open `/marketing/lead-capture` and click Create landing page, or manage published forms and landing pages with UTM tracking under `/marketing/channels/web-content`. \u2014 [Open / download video](assets/v1/marketing/M-12/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-12/demo.mp4",
-          "caption": "M-12 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-12/demo.mp4)"
+          "caption": "M-12 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-12/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-13",
-      "eyebrow": "M-13 · Email Compliance · Shipped",
-      "title": "M-13 — Pre-send unsubscribe and suppression",
+      "eyebrow": "M-13 \u00b7 Email Compliance \u00b7 Shipped",
+      "title": "M-13 \u2014 Pre-send unsubscribe and suppression",
       "toc_label": "M-13: Pre-send unsubscribe and suppression",
-      "lead": "Open a marketing email under `/marketing/channels/email` to verify the built-in Unsubscribe · Manage preferences footer link, required Mailing address compliance field under Properties, and pre-send Excluded recipients suppression summary on the Review tab. — [Open / download video](assets/v1/marketing/M-13/demo.mp4)",
+      "lead": "Open a marketing email under `/marketing/channels/email` to verify the built-in Unsubscribe \u00b7 Manage preferences footer link, required Mailing address compliance field under Properties, and pre-send Excluded recipients suppression summary on the Review tab. \u2014 [Open / download video](assets/v1/marketing/M-13/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-13/demo.mp4",
-          "caption": "M-13 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-13/demo.mp4)"
+          "caption": "M-13 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-13/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-14",
-      "eyebrow": "M-14 · Billing & Credits · Merged to dev",
-      "title": "M-14 — Credits for Marketing activities (email 10 per credit, social reply 10 per credit, AI-drafted reply, social sync 100 matched messages per credit)",
-      "toc_label": "M-14: Credits for Marketing activities (email 10 pe…",
-      "lead": "As Administrator, open `/admin/billing` to see the live credit balance (credits available, included credits used), then click **View usage details** to open `/admin/billing/usage`. That page shows the **Marketing activity rates**, the **Marketing credit usage** breakdown by activity (Email sent, Social post published, Social reply sent, Social inbound sync, AI social reply draft), and the **Recent marketing credits** ledger, followed by Usage history. Back on `/admin/billing`, click **Add card**: the portal session returns HTTP 200 and opens Stripe Sandbox Checkout (\"Enterprise Marketplace Ltd. · Sandbox\"). No card was entered or saved. Note: Account 1 has no marketing credits spent yet this billing period, so the breakdown and ledger show zeros / an empty state. Marketing credit rates still await Chris's sign-off before production. — [Open / download video](assets/v1/marketing/M-14/demo.mp4)",
+      "eyebrow": "M-14 \u00b7 Billing & Credits \u00b7 Merged to dev",
+      "title": "M-14 \u2014 Credits for Marketing activities (email 10 per credit, social reply 10 per credit, AI-drafted reply, social sync 100 matched messages per credit)",
+      "toc_label": "M-14: Credits for Marketing activities (email 10 pe\u2026",
+      "lead": "As Administrator, open `/admin/billing` to see the live credit balance (credits available, included credits used), then click **View usage details** to open `/admin/billing/usage`. That page shows the **Marketing activity rates**, the **Marketing credit usage** breakdown by activity (Email sent, Social post published, Social reply sent, Social inbound sync, AI social reply draft), and the **Recent marketing credits** ledger, followed by Usage history. Back on `/admin/billing`, click **Add card**: the portal session returns HTTP 200 and opens Stripe Sandbox Checkout (\"Enterprise Marketplace Ltd. \u00b7 Sandbox\"). No card was entered or saved. Note: Account 1 has no marketing credits spent yet this billing period, so the breakdown and ledger show zeros / an empty state. Marketing credit rates still await Chris's sign-off before production. \u2014 [Open / download video](assets/v1/marketing/M-14/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-14/demo.mp4",
-          "caption": "M-14 demo recorded on account1.enterprisecrmdev.com (Administrator) · [Open / download MP4](assets/v1/marketing/M-14/demo.mp4)"
+          "caption": "M-14 demo recorded on account1.enterprisecrmdev.com (Administrator) \u00b7 [Open / download MP4](assets/v1/marketing/M-14/demo.mp4)"
         }
       ],
-      "text": "As Administrator, open `/admin/billing` to see the live credit balance (credits available, included credits used), then click **View usage details** to open `/admin/billing/usage`. That page shows the **Marketing activity rates**, the **Marketing credit usage** breakdown by activity (Email sent, Social post published, Social reply sent, Social inbound sync, AI social reply draft), and the **Recent marketing credits** ledger, followed by Usage history. Back on `/admin/billing`, click **Add card**: the portal session returns HTTP 200 and opens Stripe Sandbox Checkout (\"Enterprise Marketplace Ltd. · Sandbox\"). No card was entered or saved. Note: Account 1 has no marketing credits spent yet this billing period, so the breakdown and ledger show zeros / an empty state. Marketing credit rates still await Chris's sign-off before production. — [Open / download video](assets/v1/marketing/M-14/demo.mp4)"
+      "text": "As Administrator, open `/admin/billing` to see the live credit balance (credits available, included credits used), then click **View usage details** to open `/admin/billing/usage`. That page shows the **Marketing activity rates**, the **Marketing credit usage** breakdown by activity (Email sent, Social post published, Social reply sent, Social inbound sync, AI social reply draft), and the **Recent marketing credits** ledger, followed by Usage history. Back on `/admin/billing`, click **Add card**: the portal session returns HTTP 200 and opens Stripe Sandbox Checkout (\"Enterprise Marketplace Ltd. \u00b7 Sandbox\"). No card was entered or saved. Note: Account 1 has no marketing credits spent yet this billing period, so the breakdown and ledger show zeros / an empty state. Marketing credit rates still await Chris's sign-off before production. \u2014 [Open / download video](assets/v1/marketing/M-14/demo.mp4)"
     },
     {
       "type": "media",
       "id": "item-m-15",
-      "eyebrow": "M-15 · Marketing Cleanup · Merged to dev",
-      "title": "M-15 — Hide SMS, PPC and Ads; remove demo data from segment and social screens",
-      "toc_label": "M-15: Hide SMS, PPC and Ads; remove demo data from seg…",
-      "lead": "Verify `/marketing/calendar` displays only Emails and Social channels (no SMS, PPC, or Ads), `/marketing/segments` and `/marketing/channels/social` show real account data with demo data removed, and legacy routes like `/marketing/channels/sms` return Screen Not Found. — [Open / download video](assets/v1/marketing/M-15/demo.mp4)",
+      "eyebrow": "M-15 \u00b7 Marketing Cleanup \u00b7 Merged to dev",
+      "title": "M-15 \u2014 Hide SMS, PPC and Ads; remove demo data from segment and social screens",
+      "toc_label": "M-15: Hide SMS, PPC and Ads; remove demo data from seg\u2026",
+      "lead": "Verify `/marketing/calendar` displays only Emails and Social channels (no SMS, PPC, or Ads), `/marketing/segments` and `/marketing/channels/social` show real account data with demo data removed, and legacy routes like `/marketing/channels/sms` return Screen Not Found. \u2014 [Open / download video](assets/v1/marketing/M-15/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-15/demo.mp4",
-          "caption": "M-15 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-15/demo.mp4)"
+          "caption": "M-15 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-15/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-16",
-      "eyebrow": "M-16 · Marketing Dashboard · Merged to dev",
-      "title": "M-16 — Fixed marketing dashboard (funnel, channel attribution)",
-      "toc_label": "M-16: Fixed marketing dashboard (funnel, channel attri…",
-      "lead": "Open `/marketing/dashboard` to view the fixed Marketing Dashboard with date range filtering, Channel performance attribution, and the Captured → Engaged → Qualified funnel. — [Open / download video](assets/v1/marketing/M-16/demo.mp4)",
+      "eyebrow": "M-16 \u00b7 Marketing Dashboard \u00b7 Merged to dev",
+      "title": "M-16 \u2014 Fixed marketing dashboard (funnel, channel attribution)",
+      "toc_label": "M-16: Fixed marketing dashboard (funnel, channel attri\u2026",
+      "lead": "Open `/marketing/dashboard` to view the fixed Marketing Dashboard with date range filtering, Channel performance attribution, and the Captured \u2192 Engaged \u2192 Qualified funnel. \u2014 [Open / download video](assets/v1/marketing/M-16/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-16/demo.mp4",
-          "caption": "M-16 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-16/demo.mp4)"
+          "caption": "M-16 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-16/demo.mp4)"
         }
       ]
     },
     {
       "type": "media",
       "id": "item-m-24",
-      "eyebrow": "M-24 · Marketing Calendar · Merged to dev",
-      "title": "M-24 — Marketing launch calendar bulk import, review, and approval (social posts + unified calendarItems)",
-      "toc_label": "M-24: Marketing launch calendar bulk import, review…",
-      "lead": "As Account Representative, open `/marketing/calendar` to see the launch calendar. Switch between the **All channels** aggregate, **Emails**, **Launch items**, **Backlog** (undated items listing) and **Social** tabs. On the **Social** tab, open the **Status** review filter (All reviewable, Pending approval, Draft, Scheduled) to focus on items awaiting review. Click **New social post** to open the social post detail flyout, which shows the **Draft** status and the **Approve** action (the flyout was closed with Cancel, nothing was approved). Note: Account 1 dev has no bulk-imported launch schedule yet. The only draft social post (\"V1 demo - launch calendar draft (M-24)\", created for this check) was saved without a scheduled date, so it does not appear on the calendar grid or in the Backlog, and the calendar grid and Backlog are shown empty. Bulk import itself is an API (`POST /api/marketing/social/posts/bulk-import` and `/api/data/calendar/items/bulk`), with no upload button on the calendar. — [Open / download video](assets/v1/marketing/M-24/demo.mp4)",
+      "eyebrow": "M-24 \u00b7 Marketing Calendar \u00b7 Merged to dev",
+      "title": "M-24 \u2014 Marketing launch calendar bulk import, review, and approval (social posts + unified calendarItems)",
+      "toc_label": "M-24: Marketing launch calendar bulk import, review\u2026",
+      "lead": "As Account Representative, open `/marketing/calendar` to see the launch calendar. Switch between the **All channels** aggregate, **Emails**, **Launch items**, **Backlog** (undated items listing) and **Social** tabs. On the **Social** tab, open the **Status** review filter (All reviewable, Pending approval, Draft, Scheduled) to focus on items awaiting review. Click **New social post** to open the social post detail flyout, which shows the **Draft** status and the **Approve** action (the flyout was closed with Cancel, nothing was approved). Note: Account 1 dev has no bulk-imported launch schedule yet. The only draft social post (\"V1 demo - launch calendar draft (M-24)\", created for this check) was saved without a scheduled date, so it does not appear on the calendar grid or in the Backlog, and the calendar grid and Backlog are shown empty. Bulk import itself is an API (`POST /api/marketing/social/posts/bulk-import` and `/api/data/calendar/items/bulk`), with no upload button on the calendar. \u2014 [Open / download video](assets/v1/marketing/M-24/demo.mp4)",
       "columns": 1,
       "ratio": "16/9",
       "items": [
         {
           "type": "video",
           "src": "assets/v1/marketing/M-24/demo.mp4",
-          "caption": "M-24 demo recorded on account1.enterprisecrmdev.com (Account Representative) · [Open / download MP4](assets/v1/marketing/M-24/demo.mp4)"
+          "caption": "M-24 demo recorded on account1.enterprisecrmdev.com (Account Representative) \u00b7 [Open / download MP4](assets/v1/marketing/M-24/demo.mp4)"
         }
       ],
-      "text": "As Account Representative, open `/marketing/calendar` to see the launch calendar. Switch between the **All channels** aggregate, **Emails**, **Launch items**, **Backlog** (undated items listing) and **Social** tabs. On the **Social** tab, open the **Status** review filter (All reviewable, Pending approval, Draft, Scheduled) to focus on items awaiting review. Click **New social post** to open the social post detail flyout, which shows the **Draft** status and the **Approve** action (the flyout was closed with Cancel, nothing was approved). Note: Account 1 dev has no bulk-imported launch schedule yet. The only draft social post (\"V1 demo - launch calendar draft (M-24)\", created for this check) was saved without a scheduled date, so it does not appear on the calendar grid or in the Backlog, and the calendar grid and Backlog are shown empty. Bulk import itself is an API (`POST /api/marketing/social/posts/bulk-import` and `/api/data/calendar/items/bulk`), with no upload button on the calendar. — [Open / download video](assets/v1/marketing/M-24/demo.mp4)"
+      "text": "As Account Representative, open `/marketing/calendar` to see the launch calendar. Switch between the **All channels** aggregate, **Emails**, **Launch items**, **Backlog** (undated items listing) and **Social** tabs. On the **Social** tab, open the **Status** review filter (All reviewable, Pending approval, Draft, Scheduled) to focus on items awaiting review. Click **New social post** to open the social post detail flyout, which shows the **Draft** status and the **Approve** action (the flyout was closed with Cancel, nothing was approved). Note: Account 1 dev has no bulk-imported launch schedule yet. The only draft social post (\"V1 demo - launch calendar draft (M-24)\", created for this check) was saved without a scheduled date, so it does not appear on the calendar grid or in the Backlog, and the calendar grid and Backlog are shown empty. Bulk import itself is an API (`POST /api/marketing/social/posts/bulk-import` and `/api/data/calendar/items/bulk`), with no upload button on the calendar. \u2014 [Open / download video](assets/v1/marketing/M-24/demo.mp4)"
     }
   ]
 }
