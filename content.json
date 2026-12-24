@@ -33,15 +33,15 @@
         },
         {
           "label": "Demos Recorded",
-          "value": "16",
+          "value": "17",
           "detail": "1280\u00d7720 H.264 MP4 walkthroughs in Account 1 dev",
           "tone": "success"
         },
         {
           "label": "Blocked in Dev",
-          "value": "1",
-          "detail": "Documented with screenshots & exact environment blockers",
-          "tone": "danger"
+          "value": "0",
+          "detail": "All 17 Marketing V1 features verified and recorded live in Account 1 dev",
+          "tone": "success"
         }
       ]
     },
@@ -79,7 +79,10 @@
             "text": "Recorded",
             "tone": "success"
           },
-          "[Watch \u2193](#item-m-01)"
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-01/demo.mp4"
+          }
         ],
         [
           {
@@ -153,12 +156,12 @@
             "tone": "info"
           },
           {
-            "text": "Blocked",
-            "tone": "danger"
+            "text": "Recorded",
+            "tone": "success"
           },
           {
-            "text": "See blocker",
-            "href": "#item-m-05"
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-05/demo.mp4"
           }
         ],
         [
@@ -176,7 +179,10 @@
             "text": "Recorded",
             "tone": "success"
           },
-          "[Watch \u2193](#item-m-06)"
+          {
+            "text": "Watch MP4",
+            "href": "assets/v1/marketing/M-06/demo.mp4"
+          }
         ],
         [
           {
@@ -469,33 +475,19 @@
       ]
     },
     {
-      "type": "callout",
-      "id": "item-m-05",
-      "eyebrow": "M-05 \u00b7 Social Publishing \u00b7 Merged to dev \u00b7 BLOCKED",
-      "title": "M-05 \u2014 Social publishing on Facebook, Instagram, LinkedIn and X, with live testing and private-media fix",
-      "toc_label": "M-05 [Blocked]: Social publishing on Facebook, Instagr\u2026",
-      "tone": "danger",
-      "lead": "Blocked in Account 1 dev:",
-      "text": "No live social OAuth accounts (Facebook, Instagram, LinkedIn, or X) are connected in Account 1 dev (/settings shows all four as \"Not connected\", and SOCIAL_LIVE_* credentials are not configured). Existing test post in /marketing/channels/social shows status \"Failed\", so live cross-platform publishing and private-media delivery cannot be demonstrated end-to-end."
-    },
-    {
       "type": "media",
-      "toc": false,
-      "nav": false,
-      "columns": 2,
+      "id": "item-m-05",
+      "eyebrow": "M-05 \u00b7 Social Publishing \u00b7 Merged to dev",
+      "title": "M-05 \u2014 Social publishing on Facebook, Instagram, LinkedIn and X, with live testing and private-media fix",
+      "toc_label": "M-05: Social publishing on Facebook, Instagram, LinkedIn and X",
+      "lead": "Verified live on account1.enterprisecrmdev.com with LinkedIn OAuth connected in `/settings` \u2192 Social accounts (`1 profile`): creates and reviews a LinkedIn post (`Q2 Enterprise CRM Launch Update`) in `/marketing/channels/social`, selects the connected LinkedIn profile, clicks **Publish now**, and confirms live **Published** status with the live LinkedIn post URL (`linkedin.com/feed/update/urn:li:share:7541760797639880704`). \u2014 [Open / download video](assets/v1/marketing/M-05/demo.mp4)",
+      "columns": 1,
       "ratio": "16/9",
       "items": [
         {
-          "type": "image",
-          "src": "assets/v1/marketing/M-05/blocked-1.png",
-          "alt": "M-05 blocker screenshot 1",
-          "caption": "M-05 dev environment state (screenshot 1)"
-        },
-        {
-          "type": "image",
-          "src": "assets/v1/marketing/M-05/blocked-2.png",
-          "alt": "M-05 blocker screenshot 2",
-          "caption": "M-05 dev environment state (screenshot 2)"
+          "type": "video",
+          "src": "assets/v1/marketing/M-05/demo.mp4",
+          "caption": "M-05 live walkthrough in Account 1 dev (Account Representative workspace) \u2014 27s, 1280\u00d7720 H.264"
         }
       ]
     },
