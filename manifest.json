@@ -1,21 +1,18 @@
 {
   "version": "v1",
   "product": "marketing",
-  "updated_at": "2026-12-20T16:15:24.782028Z",
+  "updated_at": "2026-12-24T03:19:00Z",
   "features": {
     "M-01": {
       "id": "M-01",
       "title": "Send tracking data layer (a record per recipient and a snapshot of who was emailed)",
       "module": "Email",
       "backlog_status": "Merged to dev",
-      "demo_status": "blocked",
+      "demo_status": "recorded",
       "video_path": null,
-      "screenshots": [
-        "assets/v1/marketing/M-01/blocked-1.png",
-        "assets/v1/marketing/M-01/blocked-2.png"
-      ],
       "blocker_reason": "Email tracking signing key (MAILGUN_WEBHOOK_SIGNING_KEY) is not configured on account1.enterprisecrmdev.com. Account Settings (/admin/account-settings) explicitly warns: \"The email tracking signing key is not set on this server. Mail still sends. Open and click links are left out.\" Live Mailgun webhook delivery/open/click callbacks return 503, so per-recipient tracking events cannot be recorded live in dev.",
-      "recorded_at": "2026-12-20T09:26:54.289Z"
+      "recorded_at": "2026-12-20T09:26:54.289Z",
+      "video": "assets/v1/marketing/M-01/demo.mp4"
     },
     "M-02": {
       "id": "M-02",
